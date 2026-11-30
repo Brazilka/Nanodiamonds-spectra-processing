@@ -1,6 +1,5 @@
 ```text
 _18 nm/
-|-- _charge measurements/
 |-- Cuvette PL spectra/
 |-- H3 PL 355 nm/
 |   |-- H/
